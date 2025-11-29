@@ -1,0 +1,1 @@
+Admin pages: /admin (dashboard) and /admin/login (login). Admin token stored in localStorage 'admin_token'.

@@ -1,0 +1,120 @@
+/* ---------------------------------------------------
+   TAILWIND BASE
+---------------------------------------------------- */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------------------------------------------------
+   GLOBAL BASE STYLES
+---------------------------------------------------- */
+@layer base {
+  /* Rose Gold × Blush Pink Theme */
+body {
+  background: #FFF4F6;
+  color: #4a2e30;
+}
+
+:root {
+  --blush: #FFF4F6;
+  --rose-gold: #B76E79;
+  --pink-grad: #FFE6EB;
+}
+
+.hero-gradient {
+  background: linear-gradient(180deg, var(--blush), var(--pink-grad));
+}
+
+.btn-primary {
+  background: var(--rose-gold);
+  color: white;
+}
+
+}
+
+/* ---------------------------------------------------
+   CONTAINER MAX WIDTH (1200px)
+---------------------------------------------------- */
+.container-max {
+  max-width: 1200px;
+}
+
+/* ---------------------------------------------------
+   HERO GRADIENT SECTION
+---------------------------------------------------- */
+.hero-gradient {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 250, 248, 1) 0%,
+    rgba(253, 242, 238, 1) 100%
+  );
+}
+
+/* ---------------------------------------------------
+   PRODUCT CARD HOVER ANIMATIONS
+---------------------------------------------------- */
+.product-card {
+  transition: all 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* Image animation */
+.product-image {
+  transition: transform 0.25s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.04);
+}
+
+/* ---------------------------------------------------
+   BUTTON UTILITIES
+---------------------------------------------------- */
+.btn-primary {
+  @apply bg-rupajaMaroon text-white rounded-full px-6 py-2 font-medium shadow hover:opacity-90;
+}
+
+.btn-outline {
+  @apply border border-rupajaMaroon text-rupajaMaroon px-6 py-2 rounded-full hover:bg-rupajaMaroon hover:text-white transition;
+}
+
+.btn-gold {
+  @apply bg-rupajaGold text-[#6E1B1B] rounded-full px-4 py-2 font-medium hover:brightness-110;
+}
+
+/* ---------------------------------------------------
+   CONTACT FORM STYLING
+---------------------------------------------------- */
+.contact-input {
+  @apply w-full p-3 border rounded outline-none focus:ring-1 focus:ring-rupajaMaroon;
+}
+
+/* ---------------------------------------------------
+   FOOTER
+---------------------------------------------------- */
+.footer-text {
+  @apply text-center text-sm text-gray-600 py-6;
+}
+
+/* ---------------------------------------------------
+   SMOOTH SCROLL
+---------------------------------------------------- */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ---------------------------------------------------
+   OPTIONAL: SWIPER DOT CUSTOMIZATION
+---------------------------------------------------- */
+.swiper-pagination-bullet {
+  background: #6E1B1B !important;
+  opacity: 0.4 !important;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1 !important;
+}
